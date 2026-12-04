@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: white;
+    width: 100%;
+}
+
+.WrapperContainer-dark{
+    background-color: rgba(14, 14, 14, 0.863);
+    width: 100%;
+}
+.headercontainer{
+    padding: 10px 5px;
+}
+.header_nav ul{
+    display: flex;
+    justify-content: right;
+    align-items:center;
+    gap: 15px;
+    list-style: none;
+}
+.header_nav li a{
+    display: block;
+    color: yellow;
+    text-decoration: none;
+    border: 1px solid;
+    padding: 12px ;
+}
+.wrapperContainer-hero{
+    background-color: rgba(239, 239, 138, 0.941);
+    display: flex;
+
+}
+.containerheroBanner{
+    display: flex;
+    font-size: 30px;
+    align-items: center;
+    padding: 30px;
+    
+}
+.containerheroBanner a{
+    display: inline-block;
+    background-color: rgb(219, 175, 32);
+    color: black;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    flex-direction: column;
+    align-items: flex-start;
+    
+}
+.WrapperContainer-light{
+    text-align: center;
+}
+.cursoscontainer{
+    padding: 50px;
+    text-align: center;
+}
+.cursosContainer{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 60px;
+    margin-top: 80px;
+    text-align: center;
+
+}
+.curso_card{
+    width: 33.33%;
+    text-align: left;
+}
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+.card h3{
+    margin-top: 20px;
+}
+.card p{
+    line-height: 1.5;
+}
+.btnsection_btn{
+    display: inline-block;
+    background-color: #ebeb25;
+    color: #000000;
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-bottom: 80px;
+    margin-top: 55px;
+}
+.curso{
+    padding-top: 50px;
+    
+}
+.wrapperContainer-light{
+    margin-top: 50px;
+    margin-bottom: 40px;
+    margin-left: 30px;
+    margin-right: 25px;
+}
+.title{
+    text-align: center;
+    padding-bottom: 35px;
+}
+.end{
+    text-align: right;
+    padding: 40px 40px;
+}
+.wrapperContainer-dark{
+    background-color: #252525;
+    padding: 25px;
+    text-align: center;
+    color: white;
+    
+}
+.wrapperContainer-dark a {
+    text-decoration: none;
+    color: white;
+}
+
+.WrapperContainer-dark2{
+    background-color: #063092e6;
+    color: white;
+    display: flex;
+    padding: 50px;
+    align-items: center;
+    gap: 40px;
+}
+
+
+
+
+
